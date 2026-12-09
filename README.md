@@ -1,6 +1,6 @@
 ## Hi, I'm Camden
 
-I build AI and automation that handles the tedious stuff so people don't have to. By day I'm a Financial Analytics Analyst at Vail Resorts, and I'm working on an M.S. in Computer Science (AI specialization) at Georgia Tech, part-time.
+I build AI and automation that handles the tedious stuff so people don't have to. I'm a Financial Analytics Analyst at Vail Resorts, and I'm working on an M.S. in Computer Science (AI specialization) at Georgia Tech, part-time.
 
 ### Selected work
 
